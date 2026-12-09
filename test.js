@@ -2,16 +2,17 @@
 // Solve each problem and log the result to the console.
 
 // 1. Write a function that takes in a number and returns the number times two. Then run the function and print the result.
-function numberTimesTwo():
-    number = 5
-    newNumber = 5*2
-    console.log(newNumber)
+function numberTimesTwo(number) {
+    let newNumber = number * 2
+    return newNumber
+}
 
 // Halooo :))) 2. Write a function that takes in a string and returns the string with all capital letters. Then run the function and print the result.
 console.log("Løyst oppgåve 2.");
 
-def makeCap(text : str ) -> str:
-    return text.upper()
+function makeCap(text) {
+    return text.toUpperCase()
+}
 
 
 
