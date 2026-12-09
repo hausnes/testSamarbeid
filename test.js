@@ -27,6 +27,10 @@ console.log("Løyst oppgåve 4. Denne er blitt løst. Hohahahaha!");
 console.log("Løyst oppgåve 4.");
 
 // 7. Write a function that takes in a number and returns the number as a string. Then run the function and print the result.
+function tallTilString(tall){
+    return str(tall)
+}
+console.log(tallTilString(40));
 //Kaspar
 
 // 8. Write a function that takes in a string and returns the first two letters. Then run the function and print the result.
